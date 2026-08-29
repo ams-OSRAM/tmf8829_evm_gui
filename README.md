@@ -20,3 +20,9 @@ in a browser that supports WebSerial (Chrome, Edge or another Chromium based bro
 The same file runs on **Android** using WebUSB as well.
 
 ![TMF8829 Web GUI](https://raw.githubusercontent.com/ams-OSRAM/ams-osram.github.io/main/media/tmf8829_web_gui.gif)
+
+### TMF8829 Web GUI on Android
+
+https://ams-osram.github.io/tmf8829/tmf8829_web_gui.html
+
+<img src="https://raw.githubusercontent.com/ams-OSRAM/ams-osram.github.io/main/media/tmf8829_web_gui_android.png" alt="TMF8829 Web GUI on Android" width="300">
